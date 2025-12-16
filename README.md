@@ -204,53 +204,39 @@ const mangalgouri: Developer = {
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 
-# Mangalgouri P Kademani
 
-**Full Stack Developer | Cloud Enthusiast | Security Advocate**
-
----
-
-## 👋 About
-
-Hi, I'm Mangalgouri P Kademani, a passionate developer focused on building robust, scalable, and secure web solutions. I enjoy working across the stack, learning new technologies, and collaborating on impactful projects.
+## Mangalgouri P Kademani
 
 ---
 
-## 🛠️ Skills
-
-- JavaScript (Node.js, React)
-- Python (Flask, Django)
-- Cloud: Azure, AWS
-- Databases: MongoDB, PostgreSQL
-- DevOps: Docker, GitHub Actions
-- Security Best Practices
+### About Me
+Hi! I'm Mangalgouri, a developer who values simplicity, clarity, and real-world impact. I specialize in building web applications and cloud solutions that are secure, maintainable, and user-friendly.
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gouricse&show_icons=true&theme=default" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gouricse&layout=compact&theme=default" height="150"/>
-</p>
-
----
-
-## 🌟 Featured Projects
-
-- [Portfolio Website](https://gouricse.github.io)
-- [Sample Project](https://github.com/Gouricse/SampleProject)
+### What I Do
+- Web Application Development (JavaScript, Python)
+- Cloud Integration (Azure, AWS)
+- API Design & Integration
+- Security-First Engineering
+- Automation & DevOps
 
 ---
 
-## 📫 Contact
-
-- [LinkedIn](https://linkedin.com/in/mangalgourikademani)
-- [Email](mailto:mangalgourikademani@gmail.com)
-- [GitHub](https://github.com/Gouricse)
+### My Approach
+I believe in:
+- Writing clean, readable code
+- Prioritizing security and performance
+- Continuous learning and sharing knowledge
+- Collaborating openly and respectfully
 
 ---
 
-<p align="center">
-  <i>Thanks for visiting! Let's connect and build something great.</i>
-</p>
+### Let's Connect
+Email: mangalgourikademani@gmail.com  
+LinkedIn: https://linkedin.com/in/mangalgourikademani  
+GitHub: https://github.com/Gouricse
+
+---
+
+> "Great software is built on clarity, trust, and a passion for learning."
